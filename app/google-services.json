@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "896809434228",
+    "project_id": "indian-insta-2cab5",
+    "storage_bucket": "indian-insta-2cab5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:896809434228:android:72e65f9ad287260238a521",
+        "android_client_info": {
+          "package_name": "com.aistudio.cadence.vkmqrx"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB74LlHuVi8fQVGJJDIonhq6tLcJuSA7uc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
