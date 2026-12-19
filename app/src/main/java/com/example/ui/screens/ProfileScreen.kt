@@ -1,5 +1,5 @@
 package com.example.ui.screens
-
+import com.example.indianinsta.ui.screens.Lang
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -256,8 +256,8 @@ Text("Meera ki Profile + Message") }var showReels by remember { mutableStateOf(f
 if (showReels) {
 com.example.indianinsta.ui.screens.ReelsScreen(onBack = { showReels = false })
 } else {
-Button(onClick = { showReels = true }) { Text("Reels dekho") }
-Text("Reels dekho") } }
+Button(onClick = { showReels = true }) { Lang.t("Reels dekho", "Watch Reels")) }
+Text(Lang.t("Reels dekho", "Watch Reels")) }
 }Button(onClick = { com.example.indianinsta.ui.screens.Lang.hindi = !com.example.indianinsta.ui.screens.Lang.hindi }) { Text(if (com.example.indianinsta.ui.screens.Lang.hindi) "English me karo" else "Hindi me karo") }
 Spacer(modifier = Modifier.height(14.dp))
           // Grid Tab Switcher
