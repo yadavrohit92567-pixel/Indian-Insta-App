@@ -253,7 +253,8 @@ if (showReels) {
 com.example.indianinsta.ui.screens.OtherProfileScreen(onBack = { showOther = false })
 } else {
 Button(onClick = { showOther = true }) { Text("Meera ki Profile + Message") }
-Text("Meera ki Profile + Message")
+Text("Meera ki Profile + Message") }
+if (showReels) {
 com.example.indianinsta.ui.screens.ReelsScreen(onBack = { showReels = false })
 } else {
 Button(onClick = { showReels = true }) { Lang.t("Reels dekho", "Watch Reels")) }
