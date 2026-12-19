@@ -247,7 +247,9 @@ fun ProfileScreen(
           }
 
           Spacer(modifier = Modifier.height(14.dp))
-
+var isFollowing by remember { mutableStateOf(false) }
+Button(onClick = { isFollowing = !isFollowing }, modifier = Modifier.fillMaxWidth()) { Text(if (isFollowing) "Following" else "Follow") }
+Spacer(modifier = Modifier.height(14.dp))
           // Grid Tab Switcher
           Surface(
             modifier = Modifier.widthIn(max = 600.dp).fillMaxWidth(),
