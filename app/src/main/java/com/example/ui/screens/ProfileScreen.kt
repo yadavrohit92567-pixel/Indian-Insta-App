@@ -252,7 +252,12 @@ if (showOther) {
 com.example.indianinsta.ui.screens.OtherProfileScreen(onBack = { showOther = false })
 } else {
 Button(onClick = { showOther = true }) { Text("Meera ki Profile + Message") }
-Text("Meera ki Profile + Message") }
+Text("Meera ki Profile + Message") }var showReels by remember { mutableStateOf(false) }
+if (showReels) {
+com.example.indianinsta.ui.screens.ReelsScreen(onBack = { showReels = false })
+} else {
+Button(onClick = { showReels = true }) { Text("Reels dekho") }
+Text("Reels dekho") } }
 }
 Spacer(modifier = Modifier.height(14.dp))
           // Grid Tab Switcher
