@@ -247,8 +247,13 @@ fun ProfileScreen(
           }
 
           Spacer(modifier = Modifier.height(14.dp))
-var isFollowing by remember { mutableStateOf(false) }
-Button(onClick = { isFollowing = !isFollowing }, modifier = Modifier.fillMaxWidth()) { Text(if (isFollowing) "Following" else "Follow") }
+var showOther by remember { mutableStateOf(false) }
+if (showOther) {
+com.example.indianinsta.ui.screens.OtherProfileScreen(onBack = { showOther = false })
+} else {
+Button(onClick = { showOther = true }) { Text("Meera ki Profile + Message") }
+Text("Meera ki Profile + Message") }
+}
 Spacer(modifier = Modifier.height(14.dp))
           // Grid Tab Switcher
           Surface(
