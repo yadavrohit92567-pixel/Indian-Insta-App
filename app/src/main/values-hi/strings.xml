@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="create_post_title">Ek Pal Share Karo</string>
+    <string name="create_pick_photo">Gallery Se Chuno</string>
+    <string name="create_pick_video">Video Chuno</string>
+    <string name="create_caption_label">Caption</string>
+    <string name="create_caption_placeholder">Aapke Mann Me Kya Hai?</string>
+    <string name="create_publish_button">Post Karo</string>
+    <string name="create_publishing">Post Ho Raha Hai...</string>
+    <string name="create_success">Post Ho Gaya!</string>
+    <string name="create_pick_photo_first">Pehle Photo Ya Video Chuno</string>
+</resources>
